@@ -104,21 +104,11 @@
     }
 
     h3 {
-      font-weight: 500;
-      font-size: 36rem;
-      line-height: 133%;
-      text-transform: uppercase;
-      color: $color-white;
+      max-width: 1200rem;
       margin-bottom: 50rem;
-      max-width: 615rem;
-
-      @include media('md') {
-        font-size: 32rem;
-        margin-bottom: 40rem;
-      }
-
+      
       span {
-        background: linear-gradient(180deg, #9fc1ff 0%, #1142ff 100%);
+        background: linear-gradient(156deg, #0024df 0%, #0047ff 100%);
         background-clip: text;
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;

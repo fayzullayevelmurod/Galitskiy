@@ -5,8 +5,8 @@
     }
 
     &-form {
-        background: #000C2B;
-        padding: 56rem 56rem 49rem 56rem;
+        background: $color-white;
+        padding: 45rem;
         border-radius: 65rem;
         overflow: hidden;
         position: relative;
@@ -49,12 +49,13 @@
 
         h3 {
             font-family: $font-Roboto;
-            font-weight: 400;
+            font-weight: 700;
+            font-style: Italic;
             font-size: 67rem;
-            line-height: 113%;
-            letter-spacing: -0.03em;
+            line-height: 76rem;
+            letter-spacing: -6%;
             text-transform: uppercase;
-            color: #fdfdfd;
+            color: #090D23;
             max-width: 985rem;
             margin-bottom: 20rem;
 
@@ -72,12 +73,15 @@
         }
 
         h4 {
-            font-family: $font-Gilroy;
+            font-family: $font-Roboto;
             font-weight: 300;
             font-size: 32rem;
-            letter-spacing: -0.06em;
-            color: #fff;
-            margin-bottom: 66rem;
+            line-height: 100%;
+            letter-spacing: -6%;
+            text-align: left;
+            vertical-align: middle;
+            color: #595959;
+            margin-bottom: 40rem;
 
             @include media('md') {
                 font-weight: 200;
@@ -91,7 +95,7 @@
             display: grid;
             grid-template-columns: repeat(3, 1fr);
             gap: 28rem;
-            max-width: 1316rem;
+            max-width: 1000rem;
             margin-bottom: 30rem;
 
             @include media('md') {
@@ -103,7 +107,27 @@
         }
 
         .btn-blue {
+            position: relative;
+            font-family: $font-Roboto;
+            font-weight: 600;
+            font-size: 24rem;
+            line-height: 90%;
+            letter-spacing: 1%;
+            text-align: center;
+            text-transform: uppercase;
+            color: $color-white;
+            border-radius: 16rem;
             padding: 0;
+            background: linear-gradient(98.55deg, #0024DF -3.61%, #0047FF 56.53%);
+
+            img {
+                width: 294px;
+                height: 36px;
+                position: absolute;
+                left: 0;
+                bottom: -17rem;
+                object-fit: cover;
+            }
         }
 
         li {
@@ -118,20 +142,106 @@
         }
     }
 
+    .agreement {
+        max-width: 788rem;
+
+        &__label {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            cursor: pointer;
+            user-select: none;
+        }
+
+        &__checkbox {
+            display: none;
+
+            &:checked + .agreement__box {
+            background: #2f80ed;
+            border-color: #2f80ed;
+
+            &::after {
+                opacity: 1;
+                transform: translate(-50%, -55%) rotate(45deg) scale(1);
+            }
+            }
+        }
+
+        &__box {
+            position: relative;
+            flex-shrink: 0;
+            width: 28rem;
+            height: 28rem;
+            border: 1px solid #cfcfcf;
+            border-radius: 6rem;
+            background: #fff;
+            transition: .25s;
+
+            &::after {
+            content: "";
+            position: absolute;
+            left: 50%;
+            top: 48%;
+            width: 5px;
+            height: 11px;
+            border-right: 2px solid #fff;
+            border-bottom: 2px solid #fff;
+            transform: translate(-50%, -55%) rotate(45deg) scale(0);
+            opacity: 0;
+            transition: .25s;
+            }
+        }
+
+        &__text {
+            font-family: $font-Roboto;
+            color: #9b9b9b;
+            font-size: 16rem;
+            line-height: 1.35;
+            font-weight: 400;
+
+            a {
+            color: #5a5a5a;
+            font-weight: 700;
+            text-decoration: underline;
+            text-underline-offset: 2px;
+            transition: .2s;
+            display: inline;
+
+            &:hover {
+                color: #000;
+            }
+            }
+        }
+        }
+
+        @media (max-width: 768px) {
+        .agreement {
+            &__box {
+            width: 32px;
+            height: 32px;
+            border-radius: 10px;
+            }
+
+            &__text {
+            font-size: 15px;
+            }
+        }
+        }
+
     &_img {
         position: absolute;
-        top: -189rem;
+        top: -100rem;
         right: -100rem;
-        width: 483rem;
-        height: 725rem;
+        width: 610rem;
+        height: 610rem;
         z-index: 2;
 
         @include media('md') {
             top: auto;
             right: -5rem;
             bottom: -152rem;
-            width: 205rem;
-            height: 307rem;
+            width: 300rem;
+            height: 300rem;
             transform: rotate(-12deg);
         }
     }

@@ -6,10 +6,17 @@
     align-items: start;
     justify-content: space-between;
     gap: 40rem;
+    position: relative;
 
     @include media('md') {
       align-items: start;
       flex-direction: column;
+    }
+
+    .faq_icon {
+      position: absolute;
+      top: -215rem;
+      left: 330rem;
     }
   }
 
@@ -33,10 +40,9 @@
     &_item {
       padding: 32rem 24rem;
       transition: 0.3s ease;
-      border: 1rem solid rgba(255, 255, 255, 0.26);
       border-radius: 24rem;
       backdrop-filter: blur(26.200000762939453px);
-      background: rgba(255, 255, 255, 0.04);
+      background: $color-white;
 
       @include media('md') {
         padding: 20rem 25rem;
@@ -67,17 +73,19 @@
       }
 
       h3 {
-        font-weight: 700;
+        font-family: $font-Roboto;
+        font-weight: 500;
         font-size: 28rem;
         color: $color-white;
         max-width: 400rem;
+        color: #00010A;
 
         @include media('md') {
           font-size: 22rem;
         }
 
         span {
-          background: linear-gradient(180deg, #9fc1ff 0%, #1142ff 100%);
+          background: linear-gradient(98.55deg, #0024DF -3.61%, #0047FF 56.53%);
           background-clip: text;
           -webkit-background-clip: text;
           -webkit-text-fill-color: transparent;
@@ -92,6 +100,10 @@
         width: 40rem;
         height: 40rem;
         flex-shrink: 0;
+
+        path {
+          fill: #00010A;
+        }
       }
     }
 
@@ -102,7 +114,7 @@
       transition: all 0.35s ease;
 
       p {
-        color: #aaa;
+        color: #00010A;
         font-size: 14rem;
         line-height: 1.5;
       }

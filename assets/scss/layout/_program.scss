@@ -30,28 +30,20 @@
       gap: 40rem;
     }
 
-    .section_title {
-      font-weight: 400;
-
-      @include media('md') {
-        display: none;
-      }
-    }
-
-    p,h3,li {
-      font-family: $font-Gilroy;
-      font-weight: 400;
+    p {
+      font-family: $font-Roboto;
+      font-weight: 300;
       font-size: 28rem;
       line-height: 150%;
-      color: #e6e6e6;
+      color: #E6E6E6;
 
       @include media('md') {
         font-size: 20rem;
       }
-    }
 
-    h3 {
-      font-weight: 700;
+      b {
+        font-weight: 700;
+      }
     }
 
     .btn-blue {
@@ -128,8 +120,7 @@
   }
 
   &_block {
-    border: 1rem solid #FFFFFF42;
-    background: rgba(255, 255, 255, 0.04);
+    background: $color-white;
     backdrop-filter: blur(13px);
     border-radius: 32rem;
     padding: 32rem 24rem;
@@ -141,6 +132,49 @@
       padding: 16rem 10rem;
       gap: 10rem;
       border-radius: 16rem;
+    }
+
+    .circle {
+      width: 18rem;
+      height: 18rem;
+      background: linear-gradient(180deg, #9FC1FF 0%, #1142FF 100%);
+      border-radius: 50%;
+      display: flex;
+      flex-shrink: 0;
+
+      @include media('md') {
+        width: 8rem;
+        height: 8rem;
+      }
+    }
+
+    h3 {
+      font-family: $font-Roboto;
+      font-weight: 500;
+      font-size: 24rem;
+      text-transform: capitalize;
+      background: linear-gradient(156deg, #0024df 0%, #0047ff 100%);
+      background-clip: text;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 16rem;
+
+      @include media('md') {
+        margin-bottom: 6rem;
+        font-size: 12rem;
+      }
+    }
+
+    p {
+      font-family: $font-Roboto;
+      font-weight: 400;
+      font-size: 20rem;
+      color: #00010A;
+      max-width: 290rem;
+
+      @include media('md') {
+        font-size: 9rem;
+      }
     }
 
     &.transparent {
@@ -160,45 +194,19 @@
       }
 
       .circle {
+        background: linear-gradient(98.55deg, #0024DF -3.61%, #0047FF 56.53%);
+      }
+
+      h3 {
         background: $color-white;
+        background-clip: text;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
       }
-    }
 
-    .circle {
-      width: 18rem;
-      height: 18rem;
-      background: linear-gradient(180deg, #9FC1FF 0%, #1142FF 100%);
-      border-radius: 50%;
-      display: flex;
-      flex-shrink: 0;
 
-      @include media('md') {
-        width: 8rem;
-        height: 8rem;
-      }
-    }
-
-    h3 {
-      font-weight: 500;
-      font-size: 24rem;
-      text-transform: capitalize;
-      color: $color-white;
-      margin-bottom: 16rem;
-
-      @include media('md') {
-        margin-bottom: 6rem;
-        font-size: 12rem;
-      }
-    }
-
-    p {
-      font-family: $font-Gilroy;
-      font-weight: 400;
-      font-size: 20rem;
-      color: rgba(255, 255, 255, 0.8);
-
-      @include media('md') {
-        font-size: 9rem;
+      p {
+        color: #FFFFFFCC;
       }
     }
   }

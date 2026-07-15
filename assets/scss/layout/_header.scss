@@ -1,6 +1,10 @@
 .header {
   padding: 60rem 0 20rem 0;
 
+  @include media('sm') {
+    padding: 20rem 0;
+  }
+
   .container {
     display: flex;
     align-items: center;
@@ -12,7 +16,7 @@
     align-items: center;
     gap: 32rem;
 
-    @include media('md') {
+    @include media('sm') {
       position: absolute;
       top: 0;
       left: -100%;
@@ -49,8 +53,9 @@
     display: none;
     position: relative;
     z-index: 4;
+    margin-left: auto;
 
-    @include media('md') {
+    @include media('sm') {
       display: flex;
       align-items: center;
       justify-content: center;
