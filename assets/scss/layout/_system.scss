@@ -1,0 +1,124 @@
+// system
+.system {
+  &_head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 60rem;
+    gap: 40rem;
+
+    @include media('md') {
+      align-items: start;
+      flex-direction: column;
+    }
+
+    .section_title {
+      max-width: 700rem;
+    }
+
+    p {
+      font-family: $font-Inter;
+      font-weight: 400;
+      font-size: 32rem;
+      color: rgba(255, 255, 255, 0.9);
+      max-width: 680rem;
+
+      @include media('md') {
+        font-size: 20rem;
+      }
+    }
+  }
+
+  &_in {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20rem;
+
+    @include media('md') {
+      grid-template-columns: repeat(2,1fr);
+    }
+
+    @include media('sm') {
+      grid-template-columns: repeat(1,1fr);
+    }
+  }
+
+  &_card {
+    background: #18171C;
+    border-radius: 35rem;
+    padding: 14rem;
+    position: relative;
+    z-index: 1;
+
+    &::after {
+      border-radius: 35rem;
+      content: "";
+      position: absolute;
+      z-index: -1;
+      inset: 0;
+      border: 1rem solid transparent;
+      background: linear-gradient(138.86deg, #FFFFFF 0.53%, rgba(119, 119, 119, 0.2) 99.47%);
+      mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+      mask-composite: exclude;
+
+      @include media('md') {
+          border-radius: 24rem;
+      }
+    }
+
+    @include media('md') {
+      border-radius: 24rem;
+      padding: 10rem;
+    }
+
+    &-text {
+      padding: 10rem;
+      margin-bottom: 24rem;
+    }
+
+    h3 {
+      font-weight: 400;
+      font-size: 48rem;
+      letter-spacing: -0.06em;
+      color: #fdfdfd;
+      margin-bottom: 16rem;
+
+      @include media('md') {
+        font-size: 28rem;
+      }
+    }
+
+    p {
+      font-family: $font-Gilroy;
+      font-weight: 300;
+      font-size: 20rem;
+      letter-spacing: -0.02em;
+      color: #ebebec;
+
+      @include media('md') {
+        font-size: 18rem;
+      }
+    }
+
+    img {
+      border-radius: 30rem;
+      height: 230rem;
+      width: 100%;
+      object-fit: cover;
+
+      @include media('md') {
+        border-radius: 20rem;
+      }
+    }
+  }
+
+  .btn-blue {
+    margin: 60rem auto 0 auto;
+    display: block;
+
+    @include media('md') {
+      width: 100%;
+    }
+  }
+}
+// system

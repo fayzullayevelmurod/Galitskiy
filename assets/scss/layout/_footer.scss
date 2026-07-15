@@ -1,0 +1,105 @@
+.footer {
+  background: linear-gradient(98.55deg, #0024DF -3.61%, #0047FF 56.53%);
+  padding: 40rem 0;
+  margin-top: 150rem;
+  border-top: 3rem solid #8F8F8F;
+
+  @include media('md') {
+    margin-top: 120rem;
+    padding: 32rem 0;
+  }
+
+  &_top {
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    max-width: 1400rem;
+    margin: auto;
+
+    @include media('md') {
+      flex-direction: column;
+      gap: 32rem;
+    }
+
+    h3 {
+      font-family: $font-Almarai;
+      font-weight: 700;
+      font-size: 24rem;
+      line-height: 100%;
+      text-align: left;
+      color: $color-white;
+      margin-bottom: 32rem;
+
+      @include media('md') {
+        font-size: 16rem;
+        margin-bottom: 16rem;
+      }
+    }
+
+    ul {
+      display: flex;
+      flex-direction: column;
+      gap: 32rem;
+
+      @include media('md') {
+        gap: 16rem;
+      }
+
+      a {
+        font-family: $font-Almarai;
+        font-weight: 400;
+        font-size: 16rem;
+        line-height: 100%;
+        text-align: center;
+        color: $color-white;
+        transition: .3s ease;
+        text-transform: uppercase;
+        display: flex;
+        align-items: center;
+        gap: 12rem;
+
+        @include media('md') {
+          font-size: 14rem;
+        }
+
+        &:hover {
+          color: #626262;
+        }
+
+        svg {
+          width: 24rem;
+          height: 24rem;
+        }
+      }
+    }
+  }
+
+  p {
+    font-family: $font-Almarai;
+    font-weight: 300;
+    font-size: 20rem;
+    line-height: 100%;
+    text-align: center;
+    color: #FFFFFF80;
+    max-width: 1400px;
+    text-align: center;
+    margin: 32rem auto;
+
+    @include media('md') {
+      font-size: 16rem;
+      margin: 24rem auto;
+    }
+  }
+
+  .end_text {
+    font-weight: 300;
+    font-size: 20rem;
+    text-align: center;
+    color: $color-white;
+    display: block;
+
+    @include media('md') {
+      font-size: 16rem;
+    }
+  }
+}
