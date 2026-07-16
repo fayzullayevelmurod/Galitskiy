@@ -911,64 +911,49 @@ p, h1, h2, h3, h4, h5, h6 {
   }
 }
 
+.investing {
+  margin-bottom: 120rem;
+}
 .investing_top {
-  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 60rem;
 }
-@media (max-width: 850px) {
-  .investing_top {
-    flex-direction: column-reverse;
-  }
+.investing_top .section_title {
+  margin-bottom: 60rem;
 }
-.investing_img {
-  position: absolute;
-  top: 0;
-  left: -186rem;
-  width: 843rem;
-  height: 894rem;
-}
-@media (max-width: 850px) {
-  .investing_img {
-    position: static;
-    width: 100%;
-    height: auto;
-  }
-}
-.investing_text {
+.investing_top .investing_blocks {
   display: flex;
   flex-direction: column;
-  gap: 60rem;
-  max-width: 985rem;
-  margin-left: auto;
+  gap: 80rem;
+  max-width: 600rem;
+  margin: 70rem 0;
 }
-@media (max-width: 850px) {
-  .investing_text {
-    gap: 32rem;
-  }
+.investing_top .investing_block {
+  display: flex;
+  align-items: start;
+  gap: 24rem;
 }
-.investing_text h2 {
-  font-weight: 500;
-  font-size: 60rem;
-  line-height: 170%;
+.investing_top .investing_block img {
+  width: 78rem;
+  height: 78rem;
+}
+.investing_img {
+  width: 787rem;
+}
+.investing_text h3 {
+  font-weight: 700;
+  font-size: 32rem;
+  line-height: 100%;
   text-transform: uppercase;
   color: #FFFFFF;
-}
-@media (max-width: 850px) {
-  .investing_text h2 {
-    font-size: 28rem;
-  }
-}
-.investing_text h2 span {
-  display: inline;
-  background: linear-gradient(180deg, #9fc1ff 0%, #1142ff 100%);
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  margin-bottom: 12rem;
 }
 .investing_text p {
   font-family: "Inter", sans-serif;
   font-weight: 400;
-  font-size: 32rem;
-  line-height: 144%;
+  font-size: 24rem;
+  line-height: 100%;
   color: rgba(255, 255, 255, 0.9);
 }
 .investing_text p b {
@@ -979,35 +964,12 @@ p, h1, h2, h3, h4, h5, h6 {
     font-size: 18rem;
   }
 }
-.investing_text blockquote {
-  font-family: "Inter", sans-serif;
-  font-weight: 700;
-  font-size: 38rem;
-  line-height: 132%;
-  text-align: center;
-  color: rgba(255, 255, 255, 0.9);
-  padding: 24rem 10rem;
-  border-radius: 24rem;
-  background: linear-gradient(134deg, #1d11c5 0%, #1142ff 100%);
-}
-@media (max-width: 850px) {
-  .investing_text blockquote {
-    font-size: 18rem;
-    border-radius: 16rem;
-    padding: 12rem;
-  }
-}
-@media (max-width: 850px) {
-  .investing_text blockquote br {
-    display: none;
-  }
-}
 .investing_bottom {
-  margin-top: 60rem;
+  margin-top: 170rem;
 }
 @media (max-width: 850px) {
   .investing_bottom {
-    margin-top: 24rem;
+    margin-top: 80rem;
   }
 }
 .investing_bottom h3 {
