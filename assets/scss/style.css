@@ -790,35 +790,50 @@ p, h1, h2, h3, h4, h5, h6 {
 .system_head {
   display: flex;
   align-items: center;
+  flex-direction: column;
+  margin-bottom: 34rem;
+  gap: 54rem;
+}
+.system_steps {
+  width: 100%;
+  display: flex;
+  align-items: center;
   justify-content: space-between;
-  margin-bottom: 60rem;
-  gap: 40rem;
+  position: relative;
 }
-@media (max-width: 850px) {
-  .system_head {
-    align-items: start;
-    flex-direction: column;
-  }
+.system_steps::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 100%;
+  height: 2rem;
+  background: linear-gradient(98.55deg, #0024DF -3.61%, #0047FF 56.53%);
+  z-index: -1;
 }
-.system_head .section_title {
-  max-width: 700rem;
+.system_steps .step {
+  width: 60rem;
+  height: 60rem;
+  border-radius: 50%;
+  background: linear-gradient(98.55deg, #0024DF -3.61%, #0047FF 56.53%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
-.system_head p {
-  font-family: "Inter", sans-serif;
-  font-weight: 400;
-  font-size: 32rem;
-  color: rgba(255, 255, 255, 0.9);
-  max-width: 680rem;
-}
-@media (max-width: 850px) {
-  .system_head p {
-    font-size: 20rem;
-  }
+.system_steps .step span {
+  font-family: "Manrope", sans-serif;
+  font-weight: 700;
+  font-size: 44rem;
+  line-height: 100%;
+  text-transform: uppercase;
+  color: #ebebeb;
 }
 .system_in {
+  position: relative;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 20rem;
+  gap: 76rem;
+  margin-bottom: 80rem;
 }
 @media (max-width: 850px) {
   .system_in {
@@ -830,79 +845,64 @@ p, h1, h2, h3, h4, h5, h6 {
     grid-template-columns: repeat(1, 1fr);
   }
 }
-.system_card {
-  background: #18171C;
-  border-radius: 35rem;
-  padding: 14rem;
-  position: relative;
-  z-index: 1;
-}
-.system_card::after {
-  border-radius: 35rem;
-  content: "";
+.system_in .one_icon {
   position: absolute;
+  left: -200rem;
+  top: -215rem;
+  width: 271rem;
+  height: 271rem;
   z-index: -1;
-  inset: 0;
-  border: 1rem solid transparent;
-  background: linear-gradient(138.86deg, #FFFFFF 0.53%, rgba(119, 119, 119, 0.2) 99.47%);
-  -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
-          mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
-  -webkit-mask-composite: xor;
-          mask-composite: exclude;
 }
-@media (max-width: 850px) {
-  .system_card::after {
-    border-radius: 24rem;
-  }
+.system_in .two_icon {
+  position: absolute;
+  bottom: -100rem;
+  right: -136rem;
+  width: 271rem;
+  height: 271rem;
+  transform: rotate(45deg);
 }
-@media (max-width: 850px) {
-  .system_card {
-    border-radius: 24rem;
-    padding: 10rem;
-  }
-}
-.system_card-text {
-  padding: 10rem;
-  margin-bottom: 24rem;
+.system_card {
+  background: #F5F5F5;
+  border-radius: 32rem;
+  padding: 20rem 16rem;
+  border: 1rem solid rgba(0, 0, 0, 0.2588235294);
 }
 .system_card h3 {
-  font-weight: 400;
-  font-size: 48rem;
-  letter-spacing: -0.06em;
-  color: #fdfdfd;
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-style: Italic;
+  font-size: 24rem;
+  line-height: 120%;
+  text-transform: uppercase;
+  color: #000000;
   margin-bottom: 16rem;
+  max-width: 386rem;
 }
-@media (max-width: 850px) {
-  .system_card h3 {
-    font-size: 28rem;
-  }
+.system_card h3 span {
+  background: linear-gradient(156deg, #0024df 0%, #0047ff 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 .system_card p {
-  font-family: "Gilroy", sans-serif;
-  font-weight: 300;
+  max-width: 386rem;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
   font-size: 20rem;
-  letter-spacing: -0.02em;
-  color: #ebebec;
+  line-height: 32rem;
+  color: rgba(0, 0, 0, 0.8);
 }
-@media (max-width: 850px) {
-  .system_card p {
-    font-size: 18rem;
-  }
+.system_card.blue {
+  background: linear-gradient(98.55deg, #0024DF -3.61%, #0047FF 56.53%);
 }
-.system_card img {
-  border-radius: 30rem;
-  height: 230rem;
-  width: 100%;
-  -o-object-fit: cover;
-     object-fit: cover;
+.system_card.blue h3 {
+  color: #FFFFFF;
 }
-@media (max-width: 850px) {
-  .system_card img {
-    border-radius: 20rem;
-  }
+.system_card.blue p {
+  color: rgba(255, 255, 255, 0.8);
 }
 .system .btn-blue {
-  margin: 60rem auto 0 auto;
+  margin: 0 auto;
   display: block;
 }
 @media (max-width: 850px) {
