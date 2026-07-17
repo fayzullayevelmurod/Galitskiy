@@ -15,6 +15,10 @@
     justify-content: space-between;
     position: relative;
 
+    @include media('md') {
+      display: none;
+    }
+
     &::before {
       content: '';
       position: absolute;
@@ -55,6 +59,8 @@
 
     @include media('md') {
       grid-template-columns: repeat(2,1fr);
+      gap: 24rem;
+      margin-bottom: 40rem;
     }
 
     @include media('sm') {
@@ -68,6 +74,10 @@
       width: 271rem;
       height: 271rem;
       z-index: -1;
+
+      @include media('md') {
+        display: none;
+      }
     }
 
     .two_icon {
@@ -77,6 +87,10 @@
       width: 271rem;
       height: 271rem;
       transform: rotate(45deg);
+
+      @include media('md') {
+        display: none;
+      }
     }
   }
 

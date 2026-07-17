@@ -7,8 +7,17 @@
     align-items: center;
     gap: 60rem;
 
+    @include media('md') {
+      flex-direction: column;
+      gap: 40rem;
+    }
+
     .section_title {
       margin-bottom: 60rem;
+
+      @include media('md') {
+        margin-bottom: 40rem;
+      }
     }
 
     .investing_blocks {
@@ -17,6 +26,11 @@
       gap: 80rem;
       max-width: 600rem;
       margin: 70rem 0;
+
+      @include media('md') {
+        gap: 40rem;
+        margin: 40rem 0;
+      }
     }
 
     .investing_block {
@@ -27,6 +41,11 @@
       img {
         width: 78rem;
         height: 78rem;
+
+        @include media('md') {
+          width: 40rem;
+          height: 40rem;
+        }
       }
     }
   }
@@ -44,6 +63,10 @@
       text-transform: uppercase;
       color: $color-white;
       margin-bottom: 12rem;
+
+      @include media('md') {
+        font-size: 20rem;
+      }
     }
 
     p {
@@ -52,6 +75,10 @@
       font-size: 24rem;
       line-height: 100%;
       color: rgba(255, 255, 255, 0.9);
+
+      @include media('md') {
+        font-size: 18rem;
+      }
 
       b {
         font-weight: 700;

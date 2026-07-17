@@ -1,149 +1,172 @@
 .home {
-  position: relative;
-  z-index: 1;
-  margin-top: 32rem;
+  padding-top: 240rem;
+  margin-bottom: 120rem;
+  background-image: url('../images/home_bg.png');
+  background-size: cover;
+  background-position: center;
 
   @include media('md') {
-    margin-top: 0;
+    padding-top: 20rem;
+    margin-bottom: 0;
   }
 
-  &-bg {
-    position: absolute;
-    z-index: -1;
-    top: 0;
-    left: 0;
-    right: 0;
-    margin: auto;
-    width: 1794rem;
-    height: 878rem;
-    background: #01011c;
-    border-radius: 50rem;
-    overflow: hidden;
+  .container {
+    position: relative;
 
-    @include media('md') {
-      width: calc(100% - 20rem);
-      border-radius: 20rem;
-    }
-
-    @include media('xs') {
-      height: 830rem;
-    }
-
-    .bg-img {
+    .home_big_icon {
       position: absolute;
-      left: 0;
-      top: 0;
-      height: 100%;
-      z-index: -1;
-    }
+      top: 80rem;
+      right: -200rem;
+      z-index: 3;
 
-    .circle {
-      position: absolute;
-      top: -76rem;
-      left: -130rem;
-      width: 530rem;
-      height: 530rem;
-      border-radius: 100%;
-      background: #091d84;
-      filter: blur(170px);
-      z-index: -1;
-    }
-
-    .circle_two {
-      position: absolute;
-      right: 0;
-      bottom: 92rem;
-      width: 547rem;
-      height: 700rem;
-      border-radius: 100%;
-      background: #091d84;
-      filter: blur(150px);
-      z-index: -1;
+      @include media('md') {
+        display: none;
+      }
     }
   }
 
-  &-card {
-    position: absolute;
-    bottom: 0;
-    right: 0;
-    width: 797rem;
-
-    @include media('md') {
-      bottom: 0;
-      width: 640rem;
-    }
-
-    @include media('sm') {
-      width: 550rem;
-      min-width: 550rem;
-    }
-
-    @include media('xs') {
-      width: 440rem;
-      min-width: 440rem;
-    }
-  }
-
-  &-container {
-    padding-top: 78rem;
-
-    @include media('md') {
-      padding-top: 20rem;
-    }
-  }
-
-  h1 {
-    font-weight: 700;
-    font-size: 82rem;
-    color: #f5f5f5;
-    max-width: 947rem;
-
-    @include media('md') {
-      font-size: 32rem;
-    }
+  &_text {
+    position: relative;
+    z-index: 2;
 
     span {
-      display: inline;
-      background: linear-gradient(180deg, #9fc1ff 0%, #1142ff 100%);
+      font-family: $font-Roboto;
+      font-weight: 500;
+      font-style: Medium;
+      font-size: 24rem;
+      line-height: 100%;
+      text-transform: uppercase;
+      background: linear-gradient(102.73deg, #777d97 1.9%, #fff 92.94%);
       background-clip: text;
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
+
+      @include media('md') {
+        font-size: 16rem;
+      }
+    }
+
+    h1 {
+      margin-top: 10rem;
+      font-family: $font-Roboto;
+      font-style: italic;
+      font-weight: 700;
+      font-size: 120rem;
+      line-height: 112%;
+      text-transform: uppercase;
+      background: linear-gradient(102.73deg, #777d97 2.44%, #fff 88.37%);
+      background-clip: text;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 4px 38px 0 rgba(255, 255, 255, 0.25);
+      max-width: 800rem;
+
+      @include media('md') {
+        font-size: 60rem;
+        line-height: 100%;
+        max-width: 300rem;
+      }
+
+      @include media('sm') {
+        font-size: 40rem;
+        line-height: 100%;
+        max-width: 300rem;
+      }
+    }
+
+    p {
+      max-width: 540rem;
+      font-family: $font-Roboto;
+      font-weight: 400;
+      font-size: 28rem;
+      line-height: 156%;
+      color: $color-white;
+      margin: 20rem 0 40rem 0;
+
+      @include media('md') {
+        font-size: 20rem;
+        line-height: 150%;
+        max-width: 300rem;
+      }
+
+      @include media('sm') {
+        font-size: 16rem;
+        line-height: 150%;
+        max-width: 300rem;
+      }
     }
   }
 
-  .two_title {
-    font-weight: 600;
-    font-size: 40rem;
-    color: #f5f5f5;
-    max-width: 874rem;
-    margin: 40rem 0 24rem 0;
+  &_img {
+    width: 924rem;
+    position: absolute;
+    top: -150rem;
+    left: 654rem;
 
     @include media('md') {
-      font-size: 24rem;
-      margin: 24rem 0 16rem 0;
+      width: 724rem;
+      min-width: 724rem;
+      top: -10rem;
+      left: auto;
+      right: -200rem;
+    }
+
+    @include media('sm') {
+      right: -300rem;
+    }
+
+    &_text {
+      position: absolute;
+      right: 30rem;
+      bottom: 200rem;
+      border-radius: 10rem;
+      background: linear-gradient(180deg, #171725 0%, #090914 100%);
+      padding: 16rem;
+      width: 205rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+
+      @include media('md') {
+        right: auto;
+        left: 0;
+        bottom: 50rem;
+      }
+
+      @include media('sm') {
+        bottom: 220rem;
+      }
+
+      h3 {
+        font-family: $font-Roboto;
+        font-weight: 700;
+        font-style: Italic;
+        font-size: 34rem;
+        line-height: 124%;
+        text-align: center;
+        text-transform: uppercase;
+        background: linear-gradient(102.73deg, #777d97 2.2%, #fff 90.43%);
+        background-clip: text;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        margin-bottom: 16rem;
+
+        @include media('md') {
+          font-size: 20rem;
+          line-height: 100%;
+        }
+      }
     }
   }
 
-  .description {
-    font-family: $font-Gilroy;
-    font-weight: 400;
-    font-size: 32rem;
-    color: #f5f5f5;
-    max-width: 874rem;
+  .contact {
+    position: relative;
+    z-index: 4;
+    transform: translateY(-30rem);
 
     @include media('md') {
-      font-size: 18rem;
-    }
-  }
-
-  .contact-form {
-    margin-top: 83rem;
-
-    @include media('md') {
-      margin-top: 320rem;
-      padding: 24rem 10rem;
-      width: calc(100% + 20rem);
-      transform: translateX(-10rem);
+      transform: translateY(-50rem);
+      margin-top: 300rem;
     }
   }
 }

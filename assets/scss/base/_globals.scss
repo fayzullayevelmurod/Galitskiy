@@ -139,56 +139,23 @@ p, h1, h2, h3, h4, h5, h6 {
 }
 
 .btn {
-  &-white {
-    width: auto;
-    height: 72rem;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    background: $color-white;
-    padding: 0 46.5rem;
-    border-radius: 72rem;
-    font-family: $font-Manrope;
-    font-weight: 700;
-    font-size: 24rem;
-    letter-spacing: -0.02em;
-    text-transform: uppercase;
-    color: #1D11C5;
-    box-shadow: 0px 0px 90px 0px #0E40E387;
-
-
-    @include media('md') {
-      padding: 0 30rem;
-      height: 60rem;
-      font-size: 20rem;
-    }
-  }
 
   &-blue {
-    background: linear-gradient(180deg, #9FC1FF 0%, #1142FF 100%);
-    display: inline-flex;
+    padding: 30rem 38rem;
+    position: relative;
+    font-family: $font-Roboto;
+    font-weight: 600;
+    font-size: 24rem;
+    line-height: 90%;
+    letter-spacing: 1%;
+    text-align: center;
+    text-transform: uppercase;
+    color: $color-white;
+    border-radius: 16rem;
+    display: flex;
     align-items: center;
     justify-content: center;
-    text-align: center;
-    height: 80rem;
-    width: auto;
-    border-radius: 80rem;
-    font-family: $font-Manrope;
-    font-weight: 700;
-    font-size: 26rem;
-    line-height: 77%;
-    text-transform: uppercase;
-    color: $color-black;
-    padding: 0 84rem;
-    // box-shadow: 0px 0px 90px 0px #0E40E387;
-    transition: box-shadow 0.28s ease, transform 0.28s ease;
-
-    &:hover,
-    &:focus-visible {
-      box-shadow: 0 14rem 30rem rgba(64, 96, 255, 0.35);
-      transform: translateY(-2rem);
-    }
+    background: linear-gradient(98.55deg, #0024DF -3.61%, #0047FF 56.53%);
 
     @include media('md') {
       padding: 0 30rem;
@@ -200,51 +167,60 @@ p, h1, h2, h3, h4, h5, h6 {
 
 .form {
   &-inp {
-    background: #00010A40;
     position: relative;
-    z-index: 1;
     border-radius: 16rem;
-    overflow: hidden;
 
-    &::after {
-      border-radius: 16rem;
-      content: "";
-      position: absolute;
-      z-index: -1;
-      inset: 0;
-      border: 1rem solid transparent;
-      // border: 1px solid;
-      background: linear-gradient(266.24deg, #4377FF 7.79%, rgba(255, 255, 255, 0) 93.52%);
-      mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
-      mask-composite: exclude;
+    &::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        padding: 1px;
+        border-radius: inherit;
 
-      @include media('md') {
-        border-radius: 16rem;
-      }
+        background: linear-gradient(
+            266.24deg,
+            #4377FF 7.79%,
+            rgba(255,255,255,0) 93.52%
+        );
+
+        -webkit-mask:
+            linear-gradient(#fff 0 0) content-box,
+            linear-gradient(#fff 0 0);
+        -webkit-mask-composite: xor;
+        mask-composite: exclude;
+
+        pointer-events: none;
     }
 
     input {
-      width: 100%;
-      height: 80rem;
-      font-family: $font-Roboto;
-      font-weight: 400;
-      font-size: 16rem;
-      line-height: 90%;
-      letter-spacing: 1%;
-      text-transform: uppercase;
-      padding: 0 18rem;
-      color: #00010A;
-      // background: #00010A40;
+        width: 100%;
+        height: 80rem;
 
-      &::placeholder {
-        color: #00010A;
-      }
-
-      @include media('md') {
-        height: 60rem;
-        font-size: 16rem;
         padding: 0 20rem;
-      }
+
+        border: none;
+        outline: none;
+        border-radius: inherit;
+
+        background: rgba(0, 1, 10, .25);
+
+        font-family: $font-Roboto;
+        font-size: 16rem;
+        font-weight: 400;
+        text-transform: uppercase;
+
+        color: #00010A;
+
+        &::placeholder {
+            color: #00010A;
+        }
+    }
+
+    @include media('md') {
+        input {
+            height: 60rem;
+            padding: 0 25rem;
+        }
     }
   }
 }
