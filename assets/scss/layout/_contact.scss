@@ -81,7 +81,7 @@
             position: relative;
             font-family: $font-Roboto;
             font-weight: 600;
-            font-size: 24rem;
+            font-size: 18rem;
             line-height: 90%;
             letter-spacing: 1%;
             text-align: center;
@@ -90,15 +90,7 @@
             border-radius: 16rem;
             padding: 0;
             background: linear-gradient(98.55deg, #0024DF -3.61%, #0047FF 56.53%);
-
-            img {
-                width: 294px;
-                height: 36px;
-                position: absolute;
-                left: 0;
-                bottom: -17rem;
-                object-fit: cover;
-            }
+            box-shadow: none;
         }
 
         li {

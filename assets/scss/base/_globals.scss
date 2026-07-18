@@ -141,8 +141,17 @@ p, h1, h2, h3, h4, h5, h6 {
 .btn {
 
   &-blue {
-    padding: 30rem 38rem;
     position: relative;
+    overflow: hidden;
+    isolation: isolate;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 30rem 38rem;
+    border-radius: 16rem;
+
     font-family: $font-Roboto;
     font-weight: 600;
     font-size: 24rem;
@@ -151,11 +160,52 @@ p, h1, h2, h3, h4, h5, h6 {
     text-align: center;
     text-transform: uppercase;
     color: $color-white;
-    border-radius: 16rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: linear-gradient(98.55deg, #0024DF -3.61%, #0047FF 56.53%);
+
+    background: linear-gradient(
+      98.55deg,
+      #0024DF -3.61%,
+      #0047FF 56.53%
+    );
+
+    box-shadow:
+      0 38.17rem 85.69rem rgba(0, 0, 0, 1),
+      0 2.88rem 70.57rem rgba(0, 54, 239, 0.45);
+
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      padding: 1px;
+      border-radius: inherit;
+
+      background: linear-gradient(
+        266.24deg,
+        #4377FF 7.79%,
+        rgba(255, 255, 255, 0) 93.52%
+      );
+
+      -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+
+      mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+      mask-composite: exclude;
+
+      pointer-events: none;
+    }
+
+    img {
+      position: absolute;
+      width: 300rem;
+      height: 36rem;
+      left: 0;
+      right: 0;
+      margin: auto;
+      bottom: -17rem;
+    }
 
     @include media('md') {
       padding: 0 30rem;

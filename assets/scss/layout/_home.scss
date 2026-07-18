@@ -92,8 +92,19 @@
       @include media('sm') {
         font-size: 16rem;
         line-height: 150%;
-        max-width: 300rem;
+        max-width: 170rem;
       }
+    }
+
+    .btn-blue {
+      border-radius: 8rem;
+      font-family: $font-Almarai;
+      font-weight: 700;
+      font-size: 16rem;
+      line-height: 72%;
+      letter-spacing: 14.5%;
+      text-align: center;
+      text-transform: uppercase;
     }
   }
 
@@ -113,6 +124,34 @@
 
     @include media('sm') {
       right: -300rem;
+    }
+
+    .circle {
+      width: 400rem;
+      height: 400rem;
+      position: absolute;
+      background: rgba(0, 1, 10, 1);
+      filter: blur(83rem);
+
+      &.one {
+        left: 0;
+        bottom: 0;
+      }
+
+      &.two {
+        right: -30rem;
+        bottom: 0;
+        border: 1px solid red;
+
+        @include media('md') {
+          bottom: -150rem;
+        }
+
+        @include media('sm') {
+          bottom: -130rem;
+          right: 50rem;
+        }
+      }
     }
 
     &_text {
@@ -135,6 +174,7 @@
 
       @include media('sm') {
         bottom: 220rem;
+        left: 50rem;
       }
 
       h3 {
